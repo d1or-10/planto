@@ -45,29 +45,34 @@ function Navbar() {
           </li>
 
           <li>
-            <a href="#" className="text-white font-medium text-2xl opacity-75">
+            <a href="#footer" className="text-white font-medium text-2xl opacity-75">
               Contact
             </a>
           </li>
         </ul>
 
         {/* Icons */}
-        <div className="flex items-center justify-center gap-10">
+        <div className="flex items-center justify-center gap-20">
+          
 
           <Search color="white" opacity={0.75} />
+         
+
 
           {/* Shopping Cart */}
+          <div className="fixed z-10 left-o">
           <Link to="/cart" className="relative cursor-pointer text-white">
 
-            <ShoppingBag size={30} />
+            <ShoppingBag size={30}  />
 
             <span className="absolute -top-3 -right-3 bg-green-500 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">
               {totalItems}
             </span>
 
           </Link>
+          </div>
 
-          <ListFilter color="white" opacity={0.75} />
+          
 
         </div>
       </section>
