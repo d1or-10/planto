@@ -8,6 +8,7 @@ import {
   increaseQuantity,
   decreaseQuantity,
   removeFromCart,
+  clearCart,
 } from "../features/cartSlice";
 
 import { Plus, Minus, Trash2, ShoppingBag } from "lucide-react";
@@ -169,6 +170,8 @@ function Cart() {
           onClick={() => {
             alert("Order confirmed!");
             setIsModalOpen(false);
+             dispatch(clearCart());
+            
           }}
           className="flex-1 flex items-center justify-center gap-2 py-4 rounded-full bg-green-400 text-black font-semibold hover:bg-green-300 transition"
         >

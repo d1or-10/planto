@@ -33,13 +33,13 @@ function Navbar() {
           </li>
 
           <li>
-            <a href="#" className="text-white font-medium text-2xl opacity-75">
+            <a href="#plants" className="text-white font-medium text-2xl opacity-75">
               Plants Type
             </a>
           </li>
 
           <li>
-            <a href="#" className="text-white font-medium text-2xl opacity-75">
+            <a href="#review" className="text-white font-medium text-2xl opacity-75">
               More
             </a>
           </li>
