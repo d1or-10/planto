@@ -86,7 +86,8 @@ function PlantCarousel() {
             </div>
 
             <button className="border border-white/80 rounded-xl px-8 py-2 text-xl hover:bg-white hover:text-black transition-all duration-300">
-              Buy Now
+            <a href="#plants">Buy Now</a>
+             
             </button>
           </motion.div>
         </AnimatePresence>

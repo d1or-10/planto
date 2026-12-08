@@ -16,8 +16,9 @@ function Hero() {
             eiusmod tempor incididunt ut labore et dolore magna aliqua.
           </p>
           <button className="w-50 mt-10 font-normal text-[28px] leading-none tracking-normal py-3 border-2 text-white rounded-xl opacity-75 hover:bg-white hover:text-black hover:opacity-100 transition-all duration-300">
-            {" "}
+            <a href="#plants  ">
             Explore
+            </a>
           </button>
         </div>
 

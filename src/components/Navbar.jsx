@@ -68,7 +68,7 @@ function Navbar() {
         </section>
       </header>
 
-      <div className="h-[100px]"></div>
+      <div className="h-25"></div>
     </>
   );
 }
