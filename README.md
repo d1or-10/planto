@@ -1,17 +1,70 @@
-# React + Vite
+# 🌿 Planto — Modern Plant Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and elegant online plant shop built with React. Planto provides a clean shopping experience where users can explore beautiful plants, discover trending collections, and manage their shopping cart.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **[View Planto Live](https://plantod1or.netlify.app/)**
 
-## React Compiler
+## 📸 About The Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Planto is a modern e-commerce frontend project focused on selling indoor plants. It features a clean UI, smooth animations, interactive product cards, and a functional shopping cart.
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# planto
+- 🌱 Modern and responsive UI
+- 🪴 Browse plant collections
+- 🔥 Trending products section
+- 🎠 Interactive image carousel
+- 🛒 Add products to shopping cart
+- ➕ Increase and decrease product quantities
+- 🗑️ Remove products from cart
+- 💚 Clean design with smooth animations
+- 📱 Responsive layout
+
+## 🛠️ Built With
+
+- **React.js** — UI development
+- **JavaScript** — Application logic
+- **Tailwind CSS** — Styling
+- **Redux Toolkit** — State management
+- **React Router DOM** — Navigation
+- **Swiper.js** — Interactive sliders
+- **Lucide React** — Icons
+- **Vite** — Development environment
+
+## 📂 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/d1or-10/Planto.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Planto
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will be available at:
+
+```bash
+http://localhost:5173
+```
+
+## 🎨
