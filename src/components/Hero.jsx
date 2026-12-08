@@ -6,8 +6,8 @@ import PlantCarousel from "./PlantCorousel";
 function Hero() {
   return (
     <>
-      <section className="mt-42.5 px-15 flex items-center justify-between ">
-        <div>
+      <section className="mt-42.5 px-15 flex items-center justify-between " >
+        <div id="#hero">
           <h1 className="text-white font-semibold text-[118px] leading-none tracking-normal align-middle opacity-75">
             Breath Natureal{" "}
           </h1>
